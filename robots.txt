@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://miamibeachtreeguys.com/sitemap.xml
